@@ -49,6 +49,7 @@ cask 'rectangle'        # no better ways to move windows around
 cask 'slack'
 cask 'sublime-text'
 cask 'zoom'
+cask 'zotero'			# research, whitepapers, notes and highlights
 
 # Gaming
 cask 'battle-net'
