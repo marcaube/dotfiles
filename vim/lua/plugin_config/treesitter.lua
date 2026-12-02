@@ -1,6 +1,8 @@
 -- [[ Configure Treesitter (main branch — Nvim 0.12+) ]]
 -- See `:help nvim-treesitter`
-require('nvim-treesitter').install({ 'lua', 'python', 'rust', 'typescript' })
+require('nvim-treesitter').install({
+  'html', 'htmldjango', 'javascript', 'json', 'lua', 'python', 'rust', 'toml', 'tsx', 'typescript', 'yaml',
+})
 
 vim.api.nvim_create_autocmd('FileType', {
   callback = function(args)
