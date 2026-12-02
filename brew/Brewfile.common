@@ -26,7 +26,7 @@ brew 'ouch'             # easily compress/decompress files and directories
 brew 'ripgrep'          # like grep, but faster
 brew 'rm-improved'      # a better rm, with trash support
 brew 'starship'         # a minimalist CLI prompt
-brew 'tldr'             # like 'man' but for lazy people with deadlines
+brew 'tlrc'             # tldr client: like 'man' but for lazy people with deadlines
 brew 'tmux'
 brew 'tmuxinator'
 brew 'tokei'            # to quickly count lines of code, like cloc, but faster
