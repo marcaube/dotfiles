@@ -141,7 +141,9 @@
       command: "git clone https://github.com/jasonmccreary/git-trim.git ${DOTFILES}/zsh/plugins/git-trim 2> /dev/null || exit 0"
 
     - description: Installing tmux plugins
-      command: "git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm || exit 0"
+      command: |
+        [ -d ~/.tmux/plugins/tpm ] || git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm || exit 1
+        ~/.tmux/plugins/tpm/bin/install_plugins
 
     - description: Clear sudo credential cache
       command: "[ -n \"$CI\" ] || sudo --reset-timestamp"
