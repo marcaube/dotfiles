@@ -212,12 +212,6 @@ require("lazy").setup({
       end,
     },
 
-    -- Copilot
-    {
-      "github/copilot.vim",
-      event = "InsertEnter",
-    },
-
     -- Fuzzy Finder
     {
       "nvim-telescope/telescope.nvim",
