@@ -53,6 +53,9 @@ source $DOTFILES/zsh/key-bindings.zsh
 # Include the zsh-completions plugin directory in the $fpath
 fpath=($DOTFILES/zsh/plugins/zsh-completions/src $fpath)
 
+# Completions that CLIs install with `--install-completion` (Typer/Click)
+fpath+=~/.zfunc
+
 # Cache compinit — skip full init when dump is less than 24h old
 autoload -Uz compinit
 if [[ -n ~/.zcompdump(#qN.mh+24) ]]; then
@@ -60,6 +63,9 @@ if [[ -n ~/.zcompdump(#qN.mh+24) ]]; then
 else
   compinit -C
 fi
+
+# Pick completions from an arrow-key menu
+zstyle ':completion:*' menu select
 
 if command -v pyenv 1>/dev/null 2>&1; then
   eval "$(pyenv init --path --no-rehash)"
