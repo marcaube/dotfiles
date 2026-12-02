@@ -72,3 +72,11 @@ teardown() {
   result=$(tmux -L "$TMUX_SOCKET" show-option -gv @thm_pink)
   [[ "$result" == "#"* ]]
 }
+
+@test "scrollback keeps at least 50000 lines" {
+  # tmux-sensible only raises history-limit to 50000 while it is still the
+  # default 2000, so any explicit lower value in tmux.conf would shrink it.
+  tmux -L "$TMUX_SOCKET" -f "$HOME/.tmux.conf" new-session -d -s bats_tmux
+  result=$(tmux -L "$TMUX_SOCKET" show-option -gv history-limit)
+  [ "$result" -ge 50000 ]
+}
