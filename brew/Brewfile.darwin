@@ -17,7 +17,7 @@ brew 'telnet'           # Homebrew's telnet formula is macOS-only; Linux gets it
 cask 'karabiner-elements'   # Remap keys and shortcuts at the kernel level
 cask 'hammerspoon'          # Take Karabiner's shortcuts and make the magic happen
 cask 'handy'                # Offline speech-to-text for dictating text and commands
-brew 'yqrashawn/goku/goku'  # Manage Karabiner configs with ease
+brew 'yqrashawn/goku/goku', trusted: true  # Manage Karabiner configs with ease
 
 # Pentesting / CTF / Forensics (GUI)
 cask 'burp-suite'
