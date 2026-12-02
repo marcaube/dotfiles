@@ -44,3 +44,5 @@ Thumbs.db
 
 # Project-specific neovim configs
 .nvim.lua
+
+**/.claude/.cc-writes/
