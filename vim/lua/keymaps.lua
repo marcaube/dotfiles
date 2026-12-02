@@ -61,12 +61,6 @@ map('n', '<', '<<', { desc = 'Unindent line' })
 map('v', '>', '>gv', { desc = 'Indent line(s)' })
 map('v', '<', '<gv', { desc = 'Unindent line(s)' })
 
--- Move between splits
-map('n', '<C-h>', '<C-w><Left>')
-map('n', '<C-k>', '<C-w><Up>')
-map('n', '<C-l>', '<C-w><Right>')
-map('n', '<C-j>', '<C-w><Down>')
-
 -- Add a trailing-comma and come back
 map('n', ',,', 'mxA,<esc>`x', { desc = 'Append a trailing comma' })
 map('i', ',,', '<esc>mxA,<esc>`xa', { desc = 'Append a trailing comma' })
