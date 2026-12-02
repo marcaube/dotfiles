@@ -9,3 +9,6 @@ zsh/plugins
 
 # Direnv configs
 .envrc
+
+# Backup that `kitten themes` writes on every theme switch
+kitty/kitty.conf.bak
